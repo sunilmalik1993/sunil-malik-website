@@ -1,0 +1,45 @@
+:root {
+  --bg: #f8fafc;
+  --text: #1f2937;
+  --accent: #1d4ed8;
+  --surface: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.hero {
+  background: var(--accent);
+  color: #fff;
+  padding: 3rem 1rem;
+}
+
+.container {
+  width: min(900px, 92%);
+  margin: 0 auto;
+}
+
+main .container {
+  background: var(--surface);
+  border-radius: 8px;
+  margin-top: 1rem;
+  padding: 1.25rem;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+a {
+  color: var(--accent);
+}
